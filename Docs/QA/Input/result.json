@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "executable": "Builds/Windows/RallyLab/Binaries/Win64/RallyLab-Win64-Shipping.exe",
+  "steps": [
+    {
+      "file": "01-welcome.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "07a9f120ec52e4421467dd309913e3bb9032f84a0ec3f1579614ffe8f40f2fce",
+      "screen": "welcome",
+      "action": "launch"
+    },
+    {
+      "file": "02-playing.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "ec51169ff4c2669b6a099a5919a804cda851491f42a344096883239801b237c7",
+      "stroke_label": "22d889f2fa02cd93903311789108e1210e0fd45ba9b55c43c247117c685137e4",
+      "score_label": "4f76b3721087b0c35cbce0869b5b54ab38fcd182b13182b30dd6911cf9d3b9c3",
+      "screen": "playing",
+      "action": "Enter"
+    },
+    {
+      "action": "left click on first swing cue",
+      "events": [
+        "paddle-contact",
+        "legal-return"
+      ]
+    },
+    {
+      "file": "03-workshop.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "f17520d067a31770765d8448841f4d4f85b56eb3b96b21639645d6f31cdbedaa",
+      "screen": "workshop",
+      "action": "right click, Tab"
+    },
+    {
+      "file": "04-playing.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "967fe87016d2aedf0ea399149588c9730db2cb77da1b9456ef149bdc165ec1ae",
+      "stroke_label": "6965c9d32c299461d25b6bdc5f943968f12d78ba013ae10561511375e61b01d4",
+      "score_label": "b664644fb91b013b5c6bdfc1f7929dc20175ad0ec1dbe80ca40febde9ad9b2a4",
+      "screen": "playing",
+      "action": "Tab"
+    },
+    {
+      "file": "05-paused.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "bfe61fb1d5dcdd86de324c8e3d541174bf55c2b33a37abc4dccca66053e1360a",
+      "screen": "paused",
+      "action": "P"
+    },
+    {
+      "file": "06-playing.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "6a34690a4a8a0ef70b0d9c85d55c2ac4524a035466acf33bd6e7482afd9d827f",
+      "stroke_label": "6965c9d32c299461d25b6bdc5f943968f12d78ba013ae10561511375e61b01d4",
+      "score_label": "b664644fb91b013b5c6bdfc1f7929dc20175ad0ec1dbe80ca40febde9ad9b2a4",
+      "screen": "playing",
+      "action": "P"
+    },
+    {
+      "file": "07-paused.png",
+      "size": [
+        1280,
+        720
+      ],
+      "hud_rgb": [
+        97,
+        232,
+        203
+      ],
+      "sha256": "e739d80bf23347ce4a4f50b876dfb4dd899b18c15aaf7e21607e03f9c70f04d8",
+      "screen": "paused",
+      "action": "P"
+    },
+    {
+      "screen": "closed",
+      "action": "X"
+    }
+  ],
+  "observed_mouse_axes": []
+}

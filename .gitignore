@@ -1,0 +1,10 @@
+/Binaries/
+/Builds/
+/Build/Windows/FileOpenOrder/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+*.sln
+*.suo
+__pycache__/

@@ -1,0 +1,5 @@
+* text=auto
+*.uasset binary
+*.umap binary
+*.mp4 binary
+*.png binary
